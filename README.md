@@ -12,12 +12,17 @@ I bring 15+ years of client-facing experience across healthcare, insurance, and 
 - Automated data classification, routing, reporting, and alerts
 - Customer-support and business-process automation designs
 - Human-in-the-loop workflows with validation and escalation paths
+- Tests that check whether AI output is accurate before people rely on it
 
 ## Technical Toolkit
 
-`UiPath` · `Zapier` · `Make` · `Gemini AI` · `OpenWeather API` · `Google Sheets` · `Google Drive` · `Gmail` · `Webhooks` · `APIs` · `JSON` · `Jira Automation` · `Miro`
+`UiPath` · `Zapier` · `Make` · `Gemini AI` · `OpenWeather API` · `Google Sheets` · `Google Drive` · `Gmail` · `Webhooks` · `APIs` · `JSON` · `Jira Automation` · `Miro` · `Python` · `pandas` · `Google Colab`
 
 ## Featured Projects
+
+### [Clinical Extraction Stress Test](https://github.com/lesleycolon-ai/clinical-extraction-stress-test)
+
+Built a 62-case synthetic test suite that checks whether an LLM extracts clinical facts correctly and sends uncertain answers to human review. Tracks silent failures: wrong answers that were not flagged. The final clean run passed 62 of 62, and a repeat run passed 61 of 62 with one silent failure.
 
 ### [Intelligent Construction Invoice Automation](https://github.com/lesleycolon-ai/intelligent-construction-invoice-automation)
 
@@ -29,7 +34,7 @@ Built an invoice-processing workflow using UiPath, document understanding, AI-as
 
 ### [Automated Feedback Analysis Workflow](https://github.com/lesleycolon-ai/automated-feedback-analysis-make)
 
-Created a Make workflow that uses Gemini AI to classify customer feedback, generate structured JSON output, log results to Google Sheets, and flag negative feedback for follow-up.
+Created a Make workflow that uses Gemini AI to classify customer feedback, generate structured JSON output, log results to Google Sheets, and email the sentiment and summary to the team.
 
 ### [Weather-Based Sales & Staffing Automation](https://github.com/lesleycolon-ai/weather-based-sales-staffing-zapier)
 
