@@ -16,9 +16,17 @@ I bring 15+ years of client-facing experience across healthcare, insurance, and 
 
 ## Technical Toolkit
 
-`UiPath` · `Zapier` · `Make` · `Gemini AI` · `OpenWeather API` · `Google Sheets` · `Google Drive` · `Gmail` · `Webhooks` · `APIs` · `JSON` · `Jira Automation` · `Miro` · `Python` · `pandas` · `Google Colab`
+`UiPath` · `Zapier` · `Make` · `Gemini AI` · `OpenWeather API` · `Google Sheets` · `Google Drive` · `Gmail` · `Webhooks` · `APIs` · `JSON` · `Jira Automation` · `Miro` · `Python` · `pandas` · `Google Colab` · `LlamaIndex` · `PaddleOCR` · `Tesseract` · `EasyOCR`
 
 ## Featured Projects
+
+### [RAG Pipeline for Quality Documents](https://github.com/lesleycolon-ai/rag-pipeline-quality-documents)
+
+Built a question-answering pipeline over PDFs with LlamaIndex, vector and keyword search, and reranking, then compared embedding models, retrieval setups and four answer models. Built as an extern in the Pfizer externship through Extern; published results use a made-up sample document.
+
+### [OCR Engine Comparison](https://github.com/lesleycolon-ai/ocr-engine-comparison)
+
+Compared Tesseract, PaddleOCR and EasyOCR on a scanned quality document for accuracy on key values, confidence and speed. Built as an extern in the Pfizer externship through Extern; the current results use a made-up sample document.
 
 ### [Clinical Extraction Stress Test](https://github.com/lesleycolon-ai/clinical-extraction-stress-test)
 
